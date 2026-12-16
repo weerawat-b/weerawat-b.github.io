@@ -1,5 +1,3 @@
-# Weerawat Boonwan
-
 ### Hello! I'm Art 👋
 
 <img src="image/IMG_4998.jpg" alt="MyProfile" width="150">
