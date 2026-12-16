@@ -3,7 +3,7 @@
 
 # Hi there, I'm Weerawat Boonwan 👋
 
-### Computer Science Student | Aspiring Full Stack Developer
+### Computer Science Student
 
 <img src="image/IMG_4998.jpg" width="250" height="800" />
 
