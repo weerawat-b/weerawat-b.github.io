@@ -1,3 +1,1 @@
-# Weerawat Boonwan
-
-## Projects & Coursework
+# weerawat-b.github.io
