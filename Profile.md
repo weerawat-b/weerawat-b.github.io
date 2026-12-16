@@ -1,5 +1,3 @@
-<div align="center">
-
 # Weerawat Boonwan
 
 ### Hello! I'm Art 👋
@@ -10,10 +8,6 @@
 
 Kasetsart University, Sriracha Campus
 
-KU84 | CS24
-
-</div>
-
 ---
 
 ### About Me
@@ -23,5 +17,4 @@ KU84 | CS24
 - **Age:** 21
 - **Gender:** Male
 - **University:** Kasetsart University
-- **Campus:** Sriracha
 - **Major:** Computer Science
