@@ -5,9 +5,7 @@
 
 ### Computer Science Student | Aspiring Full Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Web+Development+Enthusiast;Always+Learning+%26+Building" />
-
-<img src="https://komarev.com/ghpvc/?username=weerawat-b&style=for-the-badge&color=blue" />
+<img src="image/IMG_4998.jpg" width="250" height="800" />
 
 </div>
 
@@ -44,10 +42,14 @@
 
 ---
 
+
 ## 🤝 Connect With Me
 
 <div align="center">
 
+<a href="mailto:weerawat.b@ku.th">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 <a href="https://github.com/weerawat-b">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -55,7 +57,7 @@
 </div>
 
 <div align="center">
-
+  
 ### Thanks for visiting my profile! 💙
 
 *Keep Learning. Keep Building. Keep Growing.*
