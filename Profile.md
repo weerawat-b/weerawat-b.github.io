@@ -9,8 +9,6 @@
 
 </div>
 
----
-
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science Student at Kasetsart University
