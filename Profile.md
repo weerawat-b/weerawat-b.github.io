@@ -1,7 +1,27 @@
-# My name : Weerawat Boonwan
-# My Nickname : Art
+<div align="center">
+
+# Weerawat Boonwan
+
+### Hello! I'm Art 👋
+
+<img src="image/IMG_4998.jpg" alt="MyProfile" width="150">
+
+**Computer Science Student**
+
+Kasetsart University, Sriracha Campus
+
+KU84 | CS24
+
+</div>
+
+---
+
+### About Me
+
+- **Name:** Weerawat Boonwan
+- **Nickname:** Art
 - **Age:** 21
 - **Gender:** Male
-## Computer Science at Kasetsart University Sriracha campus (KU84) (CS24)
-
-![MyProfile]
+- **University:** Kasetsart University
+- **Campus:** Sriracha
+- **Major:** Computer Science
