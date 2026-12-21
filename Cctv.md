@@ -36,4 +36,4 @@ CCTV เป็นอุปกรณ์รักษาความปลอดภ
 
 ---
 
-[← กลับหัวข้อ Firewall](Firewalls.md) | 
+[← กลับหัวข้อ Firewall](Firewalls.md) 
