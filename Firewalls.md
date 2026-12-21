@@ -43,7 +43,7 @@ Firewall เป็นระบบรักษาความปลอดภั�
 
 | No | Fullname | Student ID | Github Page |
 |---|---|---|---|
-| 1 | Weerawat Boonwan | 6730200332 | [Firewall](Firewall.md), |
+| 1 | Weerawat Boonwan | 6730200332 | [Firewall](Firewall.md),[Cctv](Cctv.md) |
 | 2 | Chettha Thanawan | 6730200472 | 
 | 3 | Varunyu Kambut | 6730200715 | 
 | 4 | Phudit Tantijirapraphakul | 
