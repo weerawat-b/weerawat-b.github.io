@@ -40,8 +40,6 @@ CCTV เป็นอุปกรณ์รักษาความปลอดภ
 
 ### รายชื่อสมาชิกในกลุ่ม
 
-### รายชื่อสมาชิกในกลุ่ม
-
 | No | Fullname | Student ID | Github Page |
 |---|---|---|---|
 | 1 | Weerawat Boonwan | 6730200332 | [Firewall](https://weerawat-b.github.io/Firewalls), [CCTV](https://weerawat-b.github.io/Cctv) |
