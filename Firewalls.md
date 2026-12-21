@@ -46,4 +46,4 @@ Firewall เป็นระบบรักษาความปลอดภั�
 | 1 | Weerawat Boonwan | 6730200332 | [Firewall](https://weerawat-b.github.io/Firewalls), [CCTV](https://weerawat-b.github.io/Cctv) |
 | 2 | Chettha Thanawan | 6730200472 | [Firewall](https://chettha-t.github.io/Firewalls), [CCTV](https://chettha-t.github.io/Cctv) |
 | 3 | Varunyu Kambut | 6730200715 | [Firewall](https://weerawat-b.github.io/Firewalls), [CCTV](Cctv.md) |
-| 4 | Phudit Tantijirapraphakul | 6730200669 | [Firewall](https://weerawat-b.github.io/Firewalls), [CCTV](Cctv.md) |
+| 4 | Phudit Tantijirapraphakul | 6730200669 | [Firewall](https://phudit-ta.github.io/Firewalls), [CCTV](https://phudit-ta.github.io/Cctv) |
