@@ -1,8 +1,8 @@
-# 👋 Hello! I'm Art Weerawat Boonwan
+# Hello! I'm Art Weerawat Boonwan
 
 <img src="./image/IMG_4998.jpg" alt="Profile Picture" width="150">
 
-### 💻 Computer Science Student
+### Computer Science Student
 
 **Kasetsart University, Sriracha Campus**
 
@@ -10,7 +10,7 @@ Aspiring Software Developer | QA Tester | System Analyst
 
 ---
 
-## 🙋‍♂️ About Me
+## About Me
 
 - **Name:** Weerawat Boonwan
 - **Nickname:** Art
