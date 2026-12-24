@@ -184,10 +184,10 @@ phudit     pts/3
 
 | No. | Fullname | GitHub Pages |
 |---|---|---|
-| 1 | Weerawat Boonwan | |
-| 2 | Chettha Thanawan | |
-| 3 | Varunyu Kambut | |
-| 4 | Phudit Tantijirapraphakul | |
+| 1 | Weerawat Boonwan | [Lets-collab](https://weerawat-b.github.io/Lets-collab) |
+| 2 | Chettha Thanawan | [Lets-collab](https://chettha-t.github.io/Lets-collab) |
+| 3 | Varunyu Kambut | [Lets-collab](https://varunyuofficial.github.io/Lets-collab ) |
+| 4 | Phudit Tantijirapraphakul | [Lets-collab](https://phudit-ta.github.io/Lets-collab) |
 
 ---
 
