@@ -9,3 +9,5 @@
 -  **Integrity Checking in Linux:** [Integrity-Checking](https://weerawat-b.github.io/Integrity-Checking)
 -  **Security Controls:** [Firewall](https://weerawat-b.github.io/Firewalls), [CCTV](https://weerawat-b.github.io/Cctv)
 -  **Let's Collab:** [Let's Collab](https://weerawat-b.github.io/Lets-collab)
+-  **Security Requirements:** [ASVS-1.2.1](https://weerawat-b.github.io/ASVS-1.2.1)
+-  **Security Requirements:** [ASVS-2.2.1](https://weerawat-b.github.io/ASVS-2.2.1)
