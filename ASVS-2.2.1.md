@@ -4,8 +4,6 @@
 **หมวดหมู่:** V2 Validation and Business Logic  
 **Verification Level:** Level 1 (L1)
 
-[← กลับหน้าหลัก](../README.md) · [ไปยัง ASVS 1.2.1](../ASVS-1.2.1/README.md)
-
 ---
 
 ## 1. ข้อกำหนดจาก OWASP ASVS
