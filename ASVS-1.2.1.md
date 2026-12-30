@@ -4,8 +4,6 @@
 **หมวดหมู่:** V1 Encoding and Sanitization  
 **Verification Level:** Level 1 (L1)
 
-[← กลับหน้าหลัก](../README.md) · [ไปยัง ASVS 2.2.1](../ASVS-2.2.1/README.md)
-
 ---
 
 ## 1. ข้อกำหนดจาก OWASP ASVS
